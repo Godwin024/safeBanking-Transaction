@@ -2,5 +2,7 @@ package ng.safebanking.data.models;
 
 public enum TransactionType {
     DEPOSIT,
-    WITHDRAW,
+    WITHDRAWAL,
+    TRANSFER_OUT,
+    TRANSFER_IN,
 }
